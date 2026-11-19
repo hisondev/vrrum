@@ -4,9 +4,9 @@ title: Vrrum Privacy Policy
 
 # Vrrum Privacy Policy
 
-Effective November 3, 2026
+Effective November 19, 2026
 
-Vrrum uses your Mac's camera to track the position of your hands and knees so you can play air drums. All camera frames are processed on your Mac in real time. They are never stored, never uploaded, and never shared, except a screenshot that you take yourself with the app's screenshot button: it is saved to your Downloads folder, on your Mac, and goes nowhere else.
+Vrrum uses your Mac's camera to track the position of your hands and knees so you can play air drums. All camera frames are processed on your Mac in real time. They are never stored, never uploaded, and never shared, except a screenshot that you take yourself with the app's screenshot button: it is saved only in the place you choose in the Save dialog, and Vrrum sends it nowhere.
 
 Vrrum does not connect to the internet. It has no accounts, no advertising, no analytics, and no third-party SDKs that collect data.
 
