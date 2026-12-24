@@ -1,29 +1,17 @@
 ---
-title: Vrrum Privacy Policy
+title: Air Drums Privacy Policy
 ---
 
-# Vrrum Privacy Policy
-
-Effective November 19, 2026
-
-Vrrum uses your Mac's camera to track the position of your hands and knees so you can play air drums. All camera frames are processed on your Mac in real time. They are never stored, never uploaded, and never shared, except a screenshot that you take yourself with the app's screenshot button: it is saved only in the place you choose in the Save dialog, and Vrrum sends it nowhere.
-
-Vrrum does not connect to the internet. It has no accounts, no advertising, no analytics, and no third-party SDKs that collect data.
-
-Apart from such screenshots, the only data saved on your Mac are your own settings: pad layout adjustments, sensitivity levels, and whether the first-run guide was shown. They stay on your Mac, in the app's own storage, and are never sent anywhere.
-
-Contact: hison0319@gmail.com
-
-## On iPhone
+# Air Drums Privacy Policy
 
 Effective November 26, 2026
 
-The iPhone app is listed on the App Store as Vrrum and already shows its new name, Virrum, which this section uses.
+This policy covers Air Drums for Mac and Air Drums for iPhone.
 
-Virrum uses your iPhone's front camera to track the position of your hands and knees so you can play air drums. All camera frames are processed on your iPhone in real time. They are never stored, never uploaded, and never shared, except a screenshot or a recording that you take yourself with the app's screenshot or record button: it is saved only to the photo library on your iPhone, and Virrum sends it nowhere.
+Air Drums uses your device's camera (your Mac's camera, or your iPhone's front camera) to track the position of your hands and knees so you can play air drums. All camera frames are processed on your device in real time. They are never stored, never uploaded, and never shared, except screenshots and recordings that you take yourself: on the Mac, a screenshot from the app's screenshot button is saved only in the place you choose in the Save dialog; on iPhone, a screenshot or a recording from the app's screenshot or record button is saved only to the photo library on your iPhone. Air Drums sends them nowhere.
 
-Virrum does not connect to the internet. It has no accounts, no advertising, no analytics, and no third-party SDKs that collect data.
+Air Drums does not connect to the internet. It has no accounts, no advertising, no analytics, and no third-party SDKs that collect data. The Support item in the app's info menu and the link at the end of the in-app privacy policy open these web pages in your browser; the app itself sends nothing.
 
-Apart from such screenshots and recordings, the only data saved on your iPhone are your own settings: pad layout adjustments, sensitivity levels, and whether the first-run guide was shown, plus a few technical values that help the app start the camera and hand tracking. They stay on your iPhone, in the app's own storage, and are never sent anywhere.
+Apart from such screenshots and recordings, the only data saved on your device are your own settings: pad layout adjustments, sensitivity levels, and whether the first-run guide was shown. On iPhone the app also keeps a few technical values that help it start the camera and hand tracking; they say nothing about you. All of this stays on your device, in the app's own storage, and is never sent anywhere.
 
-Contact: the email address on the support page, https://hisondev.github.io/vrrum
+Contact: hison0319@gmail.com
